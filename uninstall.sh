@@ -1,5 +1,5 @@
 #!/bin/sh
-# opsec uninstaller v1.2.5
+# opsec uninstaller v1.3.0
 
 set -e
 

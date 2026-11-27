@@ -2,7 +2,7 @@
 # opsec - become sinister
 # Works on any POSIX system (Linux, macOS, BSD, etc.)
 
-VERSION="1.2.5"
+VERSION="1.3.0"
 
 ESC=$(printf '\033')
 RED="${ESC}[0;31m"

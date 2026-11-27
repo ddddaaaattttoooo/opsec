@@ -1,5 +1,5 @@
 #!/bin/sh
-# opsec installer v1.2.5
+# opsec installer v1.3.0
 # Installs opsec to /usr/local/bin (Linux/macOS)
 
 set -e
