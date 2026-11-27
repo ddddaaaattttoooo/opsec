@@ -1,4 +1,4 @@
-**Repo is back on GitHub! Enjoy Larping.**
+**Repo is on GitLab now! Enjoy Larping.**
 **This is all a parody. Nothing is being installed — it's just text being pasted in your shell.**
 
 [![Join the Discord](https://img.shields.io/badge/Join-on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/gr4uwUyYTG)
