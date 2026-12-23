@@ -62,6 +62,7 @@ opsec install   # install opsec
 opsec enable    # enable opsec
 opsec disable   # disable opsec
 opsec status    # check your opsec status
+opsec vis       # sinister screensaver: rain, spectrum, radar, hack
 opsec version   # show version
 opsec help      # show help & credits
 ```
